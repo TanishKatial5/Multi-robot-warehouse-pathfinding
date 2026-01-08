@@ -209,19 +209,7 @@ Traditional A* searches in 2D space (x, y). Space-Time A* adds time dimension (x
 
 ## 👤 Author
 
-**Your Name**
-- Portfolio: [your-website.com]
-- LinkedIn: [your-linkedin]
-- Email: [your-email]
-
----
-
-## 📄 License
-
-MIT License - feel free to use for learning and portfolio purposes.
-
----
-
-## 🙏 Acknowledgments
-
-Built as a portfolio project to demonstrate advanced robotics algorithms and system integration skills.
+**Tanish Katial**
+- Portfolio: https://tanishportfolio5.vercel.app
+- LinkedIn: www.linkedin.com/in/tanish-katial-826684236
+- Email: katialtanish@gmail.com
